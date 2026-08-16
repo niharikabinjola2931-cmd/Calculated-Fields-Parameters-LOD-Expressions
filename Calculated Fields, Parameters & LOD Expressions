@@ -1,0 +1,132 @@
+Question 1: What is a Calculated Field and why is it important in business dashboards?
+
+Ans:
+A Calculated Field is a new field created using a formula based on existing data fields.
+
+It is important because it helps create custom calculations and useful metrics, such as profit ratio or total profit, for better business analysis and decision-making.
+
+
+
+Question 2: Why can’t parameters change visuals directly in Tableau?
+
+Ans:
+Parameters only store a single value selected by the user. They cannot directly control a visual. A parameter must be connected to a calculated field, filter, or other logic to affect the visual.
+
+
+
+Question 3: When should EXCLUDE LOD be used?
+
+Ans:
+EXCLUDE LOD is used when you want to calculate a value while ignoring one or more dimensions in the view.
+
+It is useful when you want to compare the current level of detail with a higher-level overall value.
+
+
+
+Question 4: Difference between FIXED and INCLUDE LOD expressions?
+
+Ans:
+FIXED LOD calculates a value at a specific dimension level, regardless of the dimensions in the view.
+
+INCLUDE LOD adds a dimension to the calculation, even if that dimension is not included in the view.
+
+Simple difference:
+FIXED → calculates at a specified level.
+INCLUDE → adds extra detail to the calculation.
+
+
+
+Task 1: Delivery Performance Classification (Calculated Field)
+
+Business Need
+
+Operations wants to track delivery efficiency.
+
+Task
+
+Classify orders as Fast or Delayed.
+
+Condition
+
+Delivery ≤ 30 min → Fast
+
+Else → Delayed
+
+
+Ans :
+Done in Tableau Public.
+
+
+
+Task 2: Loss-Making Orders Identification
+Blinkit Orders
+
+Assignment Questions
+Pwskills
+Business Need
+
+High sales do not always mean high profit.
+
+Task
+
+Identify orders resulting in loss
+
+Ans :
+one in Tableau Public.
+
+
+
+Task 3: Top N Products Analysis (Parameter)
+
+Business Need
+
+The product team wants to focus on top-performing products.
+
+Task
+
+Create a Top N Products dynamic analysis
+
+Ans  
+Done in Tableau Peublic.
+
+
+
+Task 4: City-Level Benchmarking (FIXED LOD)
+
+Business Need
+
+Compare city performance independent of category filters.
+
+Task
+
+Calculate average sales per city using FIXED LOD.
+
+Ans :
+one in Tableau Public.
+and about the Insights 
+
+insight: the chart compares average sales across the five cities and helps identify which city has stronger sales performance.
+
+
+
+Task 5: Customer/Product Detail Impact (INCLUDE LOD)
+
+Business Need
+
+The sales team wants average sales considering product-level detail, even when product is not shown.
+
+Task
+
+Create a calculation that finds the average sales at the product level, but allows the result to be used at a
+higher level (such as Category or Region). Use INCLUDE LOD. 
+
+Ans :
+Done in Tableau Public.
+and about insights 
+
+insight: INCLUDE LOD calculates average sales using product-level detail and allows the result to be analyzed at a higher level such as category.
+
+
+
+
+
